@@ -1,0 +1,33 @@
+.container{
+  height: 500px;
+  width: 100vw;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  
+
+}
+
+.cards{
+  height: 100px;
+  width: 800px;
+  border: 2px solid blue;
+  margin: 20px;
+
+}
+
+img{
+
+  height: 50px;
+  width: 50px;
+}
+
+.button{
+
+  height: 30px;
+  width: 60px;
+  border: 2px solid black;
+  cursor: pointer;
+  margin-left: 0px;
+}
